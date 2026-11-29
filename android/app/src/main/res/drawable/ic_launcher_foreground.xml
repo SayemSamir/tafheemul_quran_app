@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground adapted from branding/logo.svg (gold + cream mark). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.2109375" android:scaleY="0.2109375">
+        <path
+            android:pathData="M256 108a56 56 0 1 0 0 84a46 46 0 1 1 0 -84z"
+            android:fillColor="#F2D896" />
+        <path
+            android:pathData="M256 356c-38 -27 -88 -31 -142 -16V206c54 -15 104 -11 142 16z"
+            android:fillColor="#FFFDF6"
+            android:strokeColor="#F2D896"
+            android:strokeWidth="9"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M256 356c38 -27 88 -31 142 -16V206c-54 -15 -104 -11 -142 16z"
+            android:fillColor="#FFFDF6"
+            android:strokeColor="#F2D896"
+            android:strokeWidth="9"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M142 238h80M142 268h70M142 298h58M290 238h80M300 268h70M310 298h58"
+            android:strokeColor="#0B5D45"
+            android:strokeWidth="5"
+            android:strokeAlpha="0.55"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M256 222v134"
+            android:strokeColor="#B8860B"
+            android:strokeWidth="7"
+            android:strokeLineCap="round" />
+    </group>
+</vector>
